@@ -9,7 +9,7 @@ def add_task():
     "Add a task to the list"
     task = input("Enter the task: ")
     tasks.append(task)
-    print(f"<{task}> has been added to the list.")
+    print(f"<{task}> has been added to the list..")
 
 
 # view all tasks
